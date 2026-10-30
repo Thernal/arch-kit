@@ -1,3 +1,5 @@
+@file:MustUseReturnValues
+
 package io.thernal.archkit.core.domain.usecase
 
 import kotlinx.coroutines.flow.Flow
