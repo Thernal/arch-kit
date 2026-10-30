@@ -44,6 +44,7 @@ about delivery.
 | `skills/arch-kit` | the same for an agent in an app that took the kit | the public surface changes — `kit status` flags a skill older than the surface (LAG) |
 | `skills/arch-kit/references/mvi/` | the architecture — guide, cookbook, migrations, reference — inside the skill, so an agent in an app has the level rules | a rule, a level line or a case changes |
 | `kit.yml` | what an app copies and what its build must provide | a module, file part or requirement changes |
+| `evals/<skill>/` | one to three cases per skill, each failing without the skill and passing with it (knowledge `docs/SKILLS.md`) | the skill changes; a run on a new model appends a row |
 
 The skill's frontmatter has to load in Claude Code and in Codex alike (knowledge `docs/SKILLS.md`): a
 `description` of at most 1024 characters — 600–900 in practice, since an app's renamed package can
