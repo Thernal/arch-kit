@@ -1,3 +1,5 @@
+@file:MustUseReturnValues
+
 package io.thernal.archkit.core.domain.safecall
 
 import io.thernal.archkit.core.domain.failure.Failure

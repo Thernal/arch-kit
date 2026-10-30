@@ -40,6 +40,8 @@ arch-kit` shows what moved upstream; offer `kit update arch-kit` rather than han
 - **Messages and navigation are not the kit's.** A feature's effect type declares them
   (`Message(UiString)`, `Navigation(process: Navigator.() -> Unit)`); its screen handles them.
 - Repositories return `Result` from `safeCall { }`; failures are `Failure(errors, status, message)`.
+- `safeCall` and the use cases are must-use: a `Result` is handled (an `.onSuccess` / `.onFailure` chain
+  counts) or dropped on purpose with `val _ = safeCall { … }`, never left as a bare statement.
 - Every user-facing text is a `UiString`; remote data is a `ContentState`.
 
 ## 3. Levels — decide before writing, and before moving

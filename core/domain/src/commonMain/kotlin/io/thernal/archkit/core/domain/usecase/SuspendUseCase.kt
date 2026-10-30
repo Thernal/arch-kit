@@ -1,3 +1,5 @@
+@file:MustUseReturnValues
+
 package io.thernal.archkit.core.domain.usecase
 
 /** One suspending call; return a `Result` built with `safeCall` when it can fail. */

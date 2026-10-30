@@ -21,6 +21,11 @@ Cancellation is rethrown, never a failure. `block` runs with a `SafeCallScope` c
 guarded call is provably wrapped. `safeCallFlow { flow }` does the same for a stream: every value a success,
 the first failure the last element.
 
+The file is `@MustUseReturnValues`, and so are the three use-case shapes: where the build runs the unused
+return value checker (`-Xreturn-value-checker=check`, build-kit and every kit), a `safeCall { }` whose `Result`
+is dropped is a compiler warning. An `.onSuccess` / `.onFailure` chain is a use; `val _ = safeCall { … }`
+drops one on purpose.
+
 Map transport errors to `Failure` at the edge. With network-kit:
 
 ```kotlin

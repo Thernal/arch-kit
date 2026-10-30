@@ -1,4 +1,4 @@
-# Synced from conventions-kit aad643d by scripts/sync-kits.py.
+# Synced from conventions-kit e9da805 by scripts/sync-kits.py.
 # Do not edit build-logic/ here: change conventions-kit and sync again.
 # The kit's build checks every file below (verifyBuildLogic).
 ab226e1fee862e08b9c09d66884ea16d9dac5baa7019ec8b35da4ef8213ff264  convention/build.gradle.kts
@@ -6,7 +6,7 @@ ab226e1fee862e08b9c09d66884ea16d9dac5baa7019ec8b35da4ef8213ff264  convention/bui
 dcb40ce4dea6eaa7fc12ce33d7f81c41c48fdea08833401b8b987fc867150198  convention/src/main/kotlin/io/thernal/archkit/buildlogic/BuildLogicManifest.kt
 c1aba73e8c54f46764eddec94c43e732146a28a37eb599f36858a3001049de8b  convention/src/main/kotlin/io/thernal/archkit/buildlogic/ComposeConventionPlugin.kt
 aa03740529fd93a014aa55622f1043594eb93861c3d0accafeedd06cfd3bf23a  convention/src/main/kotlin/io/thernal/archkit/buildlogic/InjectionConventionPlugin.kt
-6640c2aceecf26f48e4439105dc4658028786a10abeb2f8697bb0cc6e2e77ebc  convention/src/main/kotlin/io/thernal/archkit/buildlogic/KmpLibraryConventionPlugin.kt
+c6dab9925bacc2cbbecb91a20f377c2a01ccc80b5cda5df7e322aa224f754ad6  convention/src/main/kotlin/io/thernal/archkit/buildlogic/KmpLibraryConventionPlugin.kt
 2387e36ab41a5b4618f2396e29f7420e838848e31a3cd272b7edf72c55d03230  convention/src/main/kotlin/io/thernal/archkit/buildlogic/ProjectExtensions.kt
 e06a7f239111ac275e45ccdc83e1f785ed785d5fdc9cbcadaa640d1e5060209c  convention/src/main/kotlin/io/thernal/archkit/buildlogic/QualityConventionPlugin.kt
 cdcd9288b620d87e32db934a7161270daa69f64906956e9e47d934bfb78b7330  convention/src/main/kotlin/io/thernal/archkit/buildlogic/VerifyBuildLogicTask.kt
