@@ -82,5 +82,6 @@ metro = { id = "dev.zacsweers.metro", version.ref = "metro" }
 
 # Conventions (build-logic)
 archkit-kmp-library = { id = "io.thernal.archkit.kmp.library" }
+archkit-kmp-desktop = { id = "io.thernal.archkit.kmp.desktop" }
 archkit-compose = { id = "io.thernal.archkit.compose" }
 archkit-injection = { id = "io.thernal.archkit.injection" }
