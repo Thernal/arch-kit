@@ -1,6 +1,6 @@
 # arch-kit
 
-The architecture every feature of a Compose Multiplatform app (android, iosArm64, iosSimulatorArm64) is
+The architecture every feature of a Compose Multiplatform app (android, iosArm64, iosSimulatorArm64, and the desktop: `jvm`) is
 built on: domain building blocks — `Failure`, `safeCall`, use cases, `Debouncer`/`Throttler` — an event bus
 between features, and an MVI runtime for ViewModels: a screen's behaviour is one plain `Logic` that turns
 intents into states and effects, hosted by a `Store` the ViewModel owns, moving up four levels (direct

@@ -1,5 +1,6 @@
 plugins {
     alias(libs.plugins.archkit.compose)
+    alias(libs.plugins.archkit.kmp.desktop)
     alias(libs.plugins.archkit.injection)
 }
 
